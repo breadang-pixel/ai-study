@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>웹앱 배포 및 운영 가이드</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="manual-wrapper">
+        <header>
+            <h1>🚀 GitHub 웹앱 배포 및 운영 매뉴얼</h1>
+            <p>초보자를 위한 3단계 완벽 가이드</p>
+        </header>
+
+        <div class="tabs">
+            <button class="tab-button active" onclick="openTab(event, 'tab1')">PART 1. 파일 만들기</button>
+            <button class="tab-button" onclick="openTab(event, 'tab2')">PART 2. GitHub 연동</button>
+            <button class="tab-button" onclick="openTab(event, 'tab3')">PART 3. 운영 및 관리</button>
+        </div>
+
+        <div id="tab1" class="tab-content" style="display: block;">
+            <h2>🎨 PART 1. HTML / CSS / JS 파일 만들기</h2>
+            <p>웹앱을 구성하는 3가지 필수 파일을 내 컴퓨터에 올바르게 저장하는 방법입니다.</p>
+
+            <div class="step-box">
+                <h3>1. 바탕화면에 새 폴더 만들기</h3>
+                <p>가장 먼저 모든 파일을 담을 <strong>하나의 빈 폴더</strong>를 만들어야 합니다.</p>
+                <img src="https://placehold.co/800x300/e9ecef/495057?text=Create+a+New+Folder+on+Desktop" alt="폴더 생성 이미지" class="step-image">
+                <p class="img-caption">▲ 바탕화면에 'my-webapp' 같은 이름으로 새 폴더를 만듭니다.</p>
+            </div>
+
+            <div class="step-box">
+                <h3>2. AI에게 코드 요청하기</h3>
+                <p>AI에게 코드를 받을 때, 3가지 파일이 서로 연결되도록 명확히 지시하세요.</p>
+                <div class="prompt-example">
+                    <strong>💡 프롬프트 예시:</strong><br>
+                    "이 HTML 코드와 연결해서 쓸 수 있는 CSS 파일(style.css)과 JS 파일(script.js)을 만들어줘."
+                </div>
+            </div>
+
+            <div class="step-box">
+                <h3>3. 정확한 이름으로 저장하기 (매우 중요!)</h3>
+                <p>메모장을 열어 코드를 붙여넣고, 처음에 만든 <strong>하나의 폴더 안에</strong> 아래 이름으로 각각 저장합니다.</p>
+                <img src="https://placehold.co/800x350/e9ecef/495057?text=Save:+index.html+%7C+style.css+%7C+script.js" alt="파일 저장 이미지" class="step-image">
+                <p class="img-caption">▲ 파일 이름이 다르면 디자인과 탭 기능이 작동하지 않습니다.</p>
+            </div>
+        </div>
+
+        <div id="tab2" class="tab-content">
+            <h2>🌐 PART 2. GitHub 온라인 연동 (배포)</h2>
+            <p>내 컴퓨터에 있는 폴더를 전 세계 사람이 볼 수 있게 인터넷에 올리는 과정입니다.</p>
+
+            <div class="step-box">
+                <h3>1. 새 저장소(Repository) 만들기</h3>
+                <p>GitHub 메인 화면 왼쪽 상단의 초록색 <strong>[New]</strong> 버튼을 누릅니다.</p>
+                <img src="https://github.blog/wp-content/uploads/2021/01/102502849-0d33e100-3ec5-11eb-9875-927694f57218.png" alt="GitHub New Repository" class="step-image">
+                <p class="img-caption">▲ Repository name을 입력하고 반드시 'Public'으로 설정 후 Create를 누릅니다.</p>
+            </div>
+
+            <div class="step-box">
+                <h3>2. 내 폴더 안의 파일 업로드하기</h3>
+                <p>화면 중앙의 <strong>[uploading an existing file]</strong>을 클릭합니다.</p>
+                <img src="https://docs.github.com/assets/cb-22927/images/help/repository/upload-files-button.png" alt="GitHub Upload Files" class="step-image">
+                <p class="img-caption">▲ PART 1에서 만든 3개의 파일(html, css, js)을 마우스로 끌어서 창에 넣고 하단의 [Commit changes]를 누릅니다.</p>
+            </div>
+
+            <div class="step-box">
+                <h3>3. Pages 기능으로 웹사이트 켜기</h3>
+                <p>상단 메뉴 중 톱니바퀴 모양의 <strong>[Settings]</strong>로 들어간 뒤, 왼쪽 <strong>[Pages]</strong> 메뉴를 누릅니다.</p>
+                <img src="https://docs.github.com/assets/cb-112313/images/help/pages/getting-started-setup-branch.png" alt="GitHub Pages Setup" class="step-image">
+                <p class="img-caption">▲ Branch를 'None'에서 'main'으로 바꾸고 [Save]를 누르면 1~2분 뒤 나만의 웹사이트 주소가 생성됩니다.</p>
+            </div>
+        </div>
+
+        <div id="tab3" class="tab-content">
+            <h2>⚙️ PART 3. 운영 중 관리사항</h2>
+            <p>웹앱 배포 후, 기능을 수정하거나 회원을 관리할 때 필요한 지침입니다.</p>
+
+            <div class="step-box">
+                <h3>1. 기능 추가 및 업데이트 (수정본 올리기)</h3>
+                <p>화면 디자인을 바꾸거나 기능을 추가했다면 <strong>파일을 덮어쓰기</strong> 해야 합니다.</p>
+                <img src="https://placehold.co/800x300/e9ecef/495057?text=Click+[Add+file]+->+[Upload+files]+again" alt="업데이트 이미지" class="step-image">
+                <p class="img-caption">▲ GitHub 저장소 화면에서 [Add file] -> [Upload files]를 누른 뒤, 수정된 코드를 다시 끌어다 놓고 Commit 하면 자동 업데이트 됩니다.</p>
+            </div>
+
+            <div class="step-box">
+                <h3>2. 회원 가입 / 삭제 / 변경 관리</h3>
+                <p>GitHub Pages는 화면만 띄워주는 역할이므로, 회원 관리를 하려면 <strong>Firebase</strong> 같은 별도의 데이터베이스가 연결되어 있어야 합니다.</p>
+                <img src="https://placehold.co/800x350/e9ecef/495057?text=Firebase+Console+->+Authentication+->+Users" alt="회원관리 이미지" class="step-image">
+                <p class="img-caption">▲ Firebase 콘솔 접속 > [Authentication(인증)] > [Users(사용자)] 탭에서 특정 회원의 계정을 삭제하거나 비밀번호를 초기화할 수 있습니다.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

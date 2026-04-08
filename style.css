@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&display=swap');
+
+body {
+    font-family: 'Noto Sans KR', sans-serif;
+    background-color: #f1f3f5;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 40px 20px;
+}
+
+.manual-wrapper {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    overflow: hidden;
+}
+
+header {
+    background: #24292f;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+header h1 { margin: 0 0 10px 0; font-size: 24px; }
+header p { margin: 0; color: #adb5bd; }
+
+/* 탭 버튼 스타일 */
+.tabs {
+    display: flex;
+    background: #f8f9fa;
+    border-bottom: 2px solid #dee2e6;
+}
+
+.tab-button {
+    flex: 1;
+    background: inherit;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 16px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #495057;
+    transition: 0.3s;
+}
+
+.tab-button:hover { background: #e9ecef; }
+.tab-button.active {
+    background: white;
+    color: #0969da;
+    border-bottom: 3px solid #0969da;
+}
+
+/* 탭 내용 스타일 (기본적으로 모두 숨김) */
+.tab-content {
+    display: none;
+    padding: 40px;
+    animation: fadeEffect 0.5s;
+}
+
+@keyframes fadeEffect {
+    from {opacity: 0; transform: translateY(10px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+.tab-content h2 { border-left: 5px solid #0969da; padding-left: 15px; margin-bottom: 30px; }
+
+/* 단계별 박스 및 이미지 스타일 */
+.step-box {
+    background: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 25px;
+    margin-bottom: 30px;
+}
+
+.step-box h3 { color: #24292f; margin-top: 0; }
+.step-image {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    border-radius: 6px;
+    border: 1px solid #ced4da;
+    margin: 15px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.img-caption { text-align: center; font-size: 14px; color: #6c757d; font-weight: bold; }
+.prompt-example { background: #e7f5ff; border: 1px dashed #339af0; padding: 15px; border-radius: 6px; color: #1864ab; }
